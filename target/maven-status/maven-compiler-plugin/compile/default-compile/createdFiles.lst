@@ -1,0 +1,12 @@
+com/filetransfer/service/FileService.class
+com/filetransfer/session/FileTransferSession.class
+com/filetransfer/handler/FileTransferProtocolHandler.class
+com/filetransfer/service/impl/InMemoryFileService.class
+com/filetransfer/manager/SerialFileTransferManager.class
+com/filetransfer/model/FileTransferObject.class
+com/filetransfer/session/FileTransferSession$SessionState.class
+com/filetransfer/protocol/Command.class
+com/filetransfer/client/FileTransferClient.class
+com/filetransfer/server/FileTransferServer.class
+com/filetransfer/server/FileTransferServer$ClientHandler.class
+com/filetransfer/protocol/ProtocolMessage.class

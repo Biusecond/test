@@ -1,0 +1,122 @@
+2025-10-21 06:46:09.287 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:46:09.304 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:46:09.312 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:46:09.340 [Thread-1] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:46:10.348 [Thread-1] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:51512
+2025-10-21 06:46:10.357 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:51512
+2025-10-21 06:46:10.358 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:51512: filename=test1.txt, blockSize=1024
+2025-10-21 06:46:10.358 [pool-2-thread-1] WARN  c.f.h.FileTransferProtocolHandler - File not found: test1.txt
+2025-10-21 06:46:10.364 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:51512
+2025-10-21 06:46:10.375 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:46:10.400 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:46:10.402 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:46:10.402 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:46:10.403 [Thread-2] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:46:11.406 [Thread-2] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:51520
+2025-10-21 06:46:11.410 [pool-4-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:51520
+2025-10-21 06:46:11.411 [pool-4-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:51520: filename=test1.txt, blockSize=1024
+2025-10-21 06:46:11.411 [pool-4-thread-1] WARN  c.f.h.FileTransferProtocolHandler - File not found: test1.txt
+2025-10-21 06:46:11.906 [Thread-2] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:51522
+2025-10-21 06:46:11.910 [pool-4-thread-2] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:51522
+2025-10-21 06:46:11.911 [pool-4-thread-2] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:51522: filename=large_test.txt, blockSize=1024
+2025-10-21 06:46:11.911 [pool-4-thread-2] WARN  c.f.h.FileTransferProtocolHandler - File not found: large_test.txt
+2025-10-21 06:46:11.912 [pool-4-thread-2] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:51522
+2025-10-21 06:46:13.407 [pool-4-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:51520
+2025-10-21 06:46:13.408 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:46:13.418 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:46:13.420 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:46:13.420 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:46:13.425 [Thread-5] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:46:14.426 [Thread-5] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:42434
+2025-10-21 06:46:14.431 [pool-6-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:42434
+2025-10-21 06:46:14.431 [pool-6-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:42434: filename=test1.txt, blockSize=32
+2025-10-21 06:46:14.432 [pool-6-thread-1] WARN  c.f.h.FileTransferProtocolHandler - File not found: test1.txt
+2025-10-21 06:46:14.435 [pool-6-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:42434
+2025-10-21 06:46:14.436 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:47:18.265 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:47:18.288 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:47:18.288 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:47:18.320 [Thread-1] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:47:19.325 [Thread-1] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:55946
+2025-10-21 06:47:19.331 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:55946
+2025-10-21 06:47:19.332 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:55946: filename=test1.txt, blockSize=1024
+2025-10-21 06:47:19.361 [pool-2-thread-1] INFO  c.f.m.SerialFileTransferManager - Started new file transfer session: /127.0.0.1:55946_test1.txt_1761029239353
+2025-10-21 06:47:19.361 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - File transfer session started: /127.0.0.1:55946_test1.txt_1761029239353
+2025-10-21 06:47:19.365 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:55946
+2025-10-21 06:47:19.374 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:47:19.397 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:47:19.406 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:47:19.407 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:47:19.408 [Thread-2] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:47:20.414 [Thread-2] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:55958
+2025-10-21 06:47:20.417 [pool-4-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:55958
+2025-10-21 06:47:20.417 [pool-4-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:55958: filename=test1.txt, blockSize=1024
+2025-10-21 06:47:20.418 [pool-4-thread-1] WARN  c.f.h.FileTransferProtocolHandler - Another file transfer is in progress
+2025-10-21 06:47:20.914 [Thread-2] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:55966
+2025-10-21 06:47:20.915 [pool-4-thread-2] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:55966
+2025-10-21 06:47:20.916 [pool-4-thread-2] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:55966: filename=large_test.txt, blockSize=1024
+2025-10-21 06:47:20.916 [pool-4-thread-2] WARN  c.f.h.FileTransferProtocolHandler - Another file transfer is in progress
+2025-10-21 06:47:20.917 [pool-4-thread-2] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:55966
+2025-10-21 06:47:22.414 [pool-4-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:55958
+2025-10-21 06:47:22.420 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:47:22.426 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:47:22.428 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:47:22.429 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:47:22.432 [Thread-5] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:47:23.431 [Thread-5] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:60090
+2025-10-21 06:47:23.435 [pool-6-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:60090
+2025-10-21 06:47:23.436 [pool-6-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:60090: filename=test1.txt, blockSize=32
+2025-10-21 06:47:23.436 [pool-6-thread-1] WARN  c.f.h.FileTransferProtocolHandler - Another file transfer is in progress
+2025-10-21 06:47:23.442 [pool-6-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:60090
+2025-10-21 06:47:23.447 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:48:06.155 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:48:06.172 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:48:06.173 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:48:06.197 [Thread-1] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:48:07.204 [Thread-1] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:56626
+2025-10-21 06:48:07.210 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:56626
+2025-10-21 06:48:07.210 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:56626: filename=test1.txt, blockSize=32
+2025-10-21 06:48:07.244 [pool-2-thread-1] INFO  c.f.m.SerialFileTransferManager - Started new file transfer session: /127.0.0.1:56626_test1.txt_1761029287231
+2025-10-21 06:48:07.244 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - File transfer session started: /127.0.0.1:56626_test1.txt_1761029287231
+2025-10-21 06:48:07.248 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Block 1 received successfully, size: 32
+2025-10-21 06:48:07.251 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Block 2 received successfully, size: 31
+2025-10-21 06:48:07.252 [pool-2-thread-1] INFO  c.f.m.SerialFileTransferManager - File transfer completed successfully: /127.0.0.1:56626_test1.txt_1761029287231
+2025-10-21 06:48:07.254 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - File transfer completed successfully: /127.0.0.1:56626_test1.txt_1761029287231
+2025-10-21 06:48:07.256 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:56626
+2025-10-21 06:48:07.265 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:48:19.337 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:48:19.356 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:48:19.360 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:48:19.389 [Thread-1] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:48:20.395 [Thread-1] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:51780
+2025-10-21 06:48:20.401 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:51780
+2025-10-21 06:48:20.402 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:51780: filename=test1.txt, blockSize=1024
+2025-10-21 06:48:20.435 [pool-2-thread-1] INFO  c.f.m.SerialFileTransferManager - Started new file transfer session: /127.0.0.1:51780_test1.txt_1761029300423
+2025-10-21 06:48:20.435 [pool-2-thread-1] INFO  c.f.h.FileTransferProtocolHandler - File transfer session started: /127.0.0.1:51780_test1.txt_1761029300423
+2025-10-21 06:48:20.439 [pool-2-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:51780
+2025-10-21 06:48:20.447 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:48:20.470 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:48:20.472 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:48:20.472 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:48:20.473 [Thread-2] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:48:21.480 [Thread-2] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:51790
+2025-10-21 06:48:21.485 [pool-4-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:51790
+2025-10-21 06:48:21.485 [pool-4-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:51790: filename=test1.txt, blockSize=1024
+2025-10-21 06:48:21.486 [pool-4-thread-1] WARN  c.f.h.FileTransferProtocolHandler - Another file transfer is in progress
+2025-10-21 06:48:21.981 [Thread-2] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:51806
+2025-10-21 06:48:21.982 [pool-4-thread-2] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:51806
+2025-10-21 06:48:21.989 [pool-4-thread-2] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:51806: filename=large_test.txt, blockSize=1024
+2025-10-21 06:48:21.989 [pool-4-thread-2] WARN  c.f.h.FileTransferProtocolHandler - Another file transfer is in progress
+2025-10-21 06:48:21.990 [pool-4-thread-2] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:51806
+2025-10-21 06:48:23.481 [pool-4-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:51790
+2025-10-21 06:48:23.482 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped
+2025-10-21 06:48:23.492 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test1.txt
+2025-10-21 06:48:23.497 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: large_test.txt
+2025-10-21 06:48:23.497 [main] INFO  c.f.service.impl.InMemoryFileService - Saving file: test_image.jpg
+2025-10-21 06:48:23.498 [Thread-5] INFO  c.f.server.FileTransferServer - File Transfer Server started on port 18080
+2025-10-21 06:48:24.499 [Thread-5] INFO  c.f.server.FileTransferServer - New client connected: /127.0.0.1:53684
+2025-10-21 06:48:24.500 [pool-6-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client handler started for: /127.0.0.1:53684
+2025-10-21 06:48:24.501 [pool-6-thread-1] INFO  c.f.h.FileTransferProtocolHandler - Received filename request from client /127.0.0.1:53684: filename=test1.txt, blockSize=32
+2025-10-21 06:48:24.501 [pool-6-thread-1] WARN  c.f.h.FileTransferProtocolHandler - Another file transfer is in progress
+2025-10-21 06:48:24.503 [pool-6-thread-1] INFO  c.f.s.FileTransferServer$ClientHandler - Client disconnected: /127.0.0.1:53684
+2025-10-21 06:48:24.508 [main] INFO  c.f.server.FileTransferServer - File Transfer Server stopped

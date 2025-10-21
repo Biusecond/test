@@ -1,0 +1,10 @@
+/workspace/src/main/java/com/filetransfer/server/FileTransferServer.java
+/workspace/src/main/java/com/filetransfer/service/impl/InMemoryFileService.java
+/workspace/src/main/java/com/filetransfer/service/FileService.java
+/workspace/src/main/java/com/filetransfer/protocol/Command.java
+/workspace/src/main/java/com/filetransfer/handler/FileTransferProtocolHandler.java
+/workspace/src/main/java/com/filetransfer/protocol/ProtocolMessage.java
+/workspace/src/main/java/com/filetransfer/manager/SerialFileTransferManager.java
+/workspace/src/main/java/com/filetransfer/session/FileTransferSession.java
+/workspace/src/main/java/com/filetransfer/model/FileTransferObject.java
+/workspace/src/main/java/com/filetransfer/client/FileTransferClient.java
